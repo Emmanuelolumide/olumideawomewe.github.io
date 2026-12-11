@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olumide Awomewe</title>
+<meta name="claude:search" content="A simple one-column academic homepage for a climate researcher working on drought, climate projections and renewable energy in Africa. It lists research interests, projects, publications, education, methods and tools, and contact details on a plain white page. Also called a researcher profile, academic website or personal homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE plain academic homepage, quiet and readable
+   IDEA a one-page CV: one column, short sections, nothing decorative
+   PICTURE a round portrait (monogram until a photo is added)
+   COLOUR white, near-black ink, grey for details, one blue for links
+   TYPE Source Sans 3 throughout
+   LAYOUT single centred column about 720px wide on every screen */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111417);--ink:light-dark(#1b1f23,#e8ebee);--mute:light-dark(#5b6670,#a3adb6);--rule:light-dark(#e3e7eb,#262c32);--link:light-dark(#1659a6,#79b4f2);--soft:light-dark(#f3f5f7,#1a1f24)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.col{max-width:720px;margin:0 auto;padding:0 max(20px,4vw)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--rule);z-index:2}
+nav .col{display:flex;flex-wrap:wrap;gap:0 20px;padding-block:10px}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--link)}
+header{padding:48px 0 8px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.photo{width:112px;height:112px;border-radius:50%;object-fit:cover;background:var(--soft);border:1px solid var(--rule);display:grid;place-items:center;font-weight:700;font-size:36px;color:var(--mute)}
+.sub{margin:0;color:var(--mute);font-size:15px}
+h1{margin:2px 0 4px;font-size:clamp(32px,5vw,42px);line-height:1.1;letter-spacing:-.01em}
+.aff{margin:0;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);background:var(--soft);border-radius:6px;padding:8px 12px;margin:24px 0 0}
+section{padding:28px 0;border-top:1px solid var(--rule)}
+section:first-of-type{border-top:0}
+h2{font-size:22px;margin:0 0 12px;letter-spacing:-.01em}
+h3{font-size:17px;margin:0}
+p{margin:0 0 12px}
+ul,ol{margin:0;padding-left:22px}
+li{margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.tags{color:var(--mute);font-size:15px;margin:2px 0 6px}
+.pubs li{margin-bottom:12px}
+.pubs .m{color:var(--mute)}
+.entry{margin-bottom:14px}
+.entry p{margin:0;color:var(--mute)}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px}
+dt{font-weight:600}
+dd{margin:0}
+footer{border-top:1px solid var(--rule);color:var(--mute);font-size:14px;padding:20px 0 36px}
+@media(max-width:600px){header{grid-template-columns:minmax(0,1fr);padding-top:32px}.photo{width:88px;height:88px;font-size:28px}dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="col">
+  <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</div></nav>
+
+<main class="col">
+  <header id="about">
+    <img class="photo" src="photo.jpg" alt="Portrait of Olumide E. Awomewe" width="112" height="112">
+    <div>
+      <p class="sub">Climate researcher</p>
+      <h1>Olumide E. Awomewe</h1>
+      <p class="aff">Department of Space Science and Applied Physics, University of Zimbabwe</p>
+    </div>
+  </header>
+
+  <section>
+    <p>I study how climate change affects West and Southern Africa, from future drought risk to the outlook for solar and wind energy. My work uses multi-model CMIP6 projections, including NASA's NEX-GDDP-CMIP6 downscaled simulations, alongside observational records to turn global climate scenarios into regional evidence.</p>
+    <div class="links">
+      <a href="mailto:awomeweolu@gmail.com">Email</a>
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=pfzwNdkAAAAJ">Google Scholar</a>
+      <a href="https://www.linkedin.com/in/awomewe-olumide-emmanuel-043342242">LinkedIn</a>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research interests</h2>
+    <ul>
+      <li>Future drought risk over West Africa</li>
+      <li>Multi-model climate projections with NASA NEX-GDDP-CMIP6</li>
+      <li>Renewable energy resources in a changing climate: solar radiation and wind energy potential</li>
+      <li>Rainfall variability and the West African Monsoon</li>
+      <li>Climate extremes and drought indices such as SPI</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Research projects</h2>
+    <div class="entry">
+      <h3>Future drought risk over West Africa</h3>
+      <p class="tags">NEX-GDDP-CMIP6 · Multi-model ensemble · Drought indices</p>
+      <p>A multi-model assessment of how drought risk across West Africa may change under future emission scenarios, using NASA's downscaled CMIP6 simulations.</p>
+    </div>
+    <div class="entry">
+      <h3>Wind energy potential in a warming climate</h3>
+      <p class="tags">CMIP6 · Wind energy · Southern Africa</p>
+      <p>Projecting how wind energy potential over Southern Africa may shift as the climate warms.</p>
+    </div>
+    <div class="entry">
+      <h3>Solar radiation for power generation in Nigeria</h3>
+      <p class="tags">Solar radiation · Renewable energy · Nigeria</p>
+      <p>Assessing solar radiation across Nigeria as a source for power generation.</p>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li><b>Awomewe, O.E.</b>, Odunmorayo, M.T., Oyekunle, I.D., Soliu, O.U., &amp; Adejuwon, S.O. (2026). Multi-model assessment of future drought risk over West Africa using NASA NEX-GDDP CMIP6 simulation. <span class="m"><i>Environmental Research: Climate</i>, 5(3), 035024.</span> <a href="https://doi.org/10.1088/2752-5295/ae7c25">doi:10.1088/2752-5295/ae7c25</a></li>
+      <li><b>Awomewe, O.E.</b>, &amp; Odunmorayo, M.T. (2024). Assessment of solar radiation as a power generation source in Nigeria. <span class="m">Preprint.</span> <a href="https://doi.org/10.21203/rs.3.rs-4863126/v1">doi:10.21203/rs.3.rs-4863126/v1</a></li>
+      <li><b>Awomewe, O.E.</b>, &amp; Odunmorayo, M.T. Projection of wind energy potential in a warming climate over Southern Africa. <span class="m"><i>Environmental Research Communications</i>, under review.</span></li>
+    </ol>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry"><h3>B.Tech. Meteorology and Climate Science</h3><p>Federal University of Technology Akure (FUTA), Nigeria</p></div>
+  </section>
+
+  <section id="tools">
+    <h2>Methods &amp; tools</h2>
+    <dl>
+      <dt>Climate data</dt><dd>NASA NEX-GDDP-CMIP6, CMIP6 multi-model ensembles</dd>
+      <dt>Analysis</dt><dd>Drought indices, climate projections, renewable energy resource assessment</dd>
+      <dt>Programming</dt><dd>Python, R</dd>
+    </dl>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I welcome research collaborations and questions about climate change, drought and renewable energy in Africa.</p>
+    <p>Email: <a href="mailto:awomeweolu@gmail.com">awomeweolu@gmail.com</a> or <a href="mailto:emmanuelolumide3@gmail.com">emmanuelolumide3@gmail.com</a></p>
+    <p>ORCID: <a href="https://orcid.org/0009-0003-7270-6774">0009-0003-7270-6774</a></p>
+  </section>
+</main>
+
+<footer><div class="col">© 2026 Olumide E. Awomewe · Built with GitHub Pages</div></footer>
+</body>
+</html>
